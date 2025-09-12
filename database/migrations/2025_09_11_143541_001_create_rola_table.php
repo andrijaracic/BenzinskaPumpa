@@ -15,7 +15,7 @@ return new class extends Migration {
         Schema::create('rola', function (Blueprint $table) {
             $table->id();
 
-            $table->bigInteger('naziv');
+            $table->string('naziv');
 
             $table->timestamp('created_at')->nullable();
 

@@ -16,6 +16,7 @@ return new class extends Migration {
             $table
                 ->bigInteger('rola_id')
                 ->unsigned()
+                ->default(2)
                 ->after('profile_photo_path');
 
             $table

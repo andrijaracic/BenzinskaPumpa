@@ -11,10 +11,18 @@ class Proizvod extends Model
 
     protected $table = 'proizvod';
 
-    protected $guarded = [];
+   
+    protected $fillable = [
+        'naziv', 
+        'cena', 
+        'na_akciji', 
+        'popust_procenat'
+    ];
 
+    // Relacija sa StavkaTransakcija
     public function stavkaTransakcijas()
     {
         return $this->hasMany(StavkaTransakcija::class);
     }
 }
+

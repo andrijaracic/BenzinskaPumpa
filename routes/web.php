@@ -15,3 +15,11 @@ Route::middleware([
         return view('dashboard');
     })->name('dashboard');
 });
+
+Route::prefix('admin')->middleware(['auth'])->group(function() {
+    Route::resource('proizvodi', App\Http\Controllers\Admin\ProizvodController::class)
+        ->parameters(['proizvodi' => 'proizvod']);
+});
+
+
+

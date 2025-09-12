@@ -23,7 +23,7 @@ class RolaFactory extends Factory
     public function definition(): array
     {
         return [
-            'naziv' => fake()->randomNumber(),
+            'naziv' => fake()->text(255),
         ];
     }
 }

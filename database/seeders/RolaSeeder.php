@@ -2,18 +2,17 @@
 
 namespace Database\Seeders;
 
-use App\Models\Rola;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 class RolaSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
     public function run(): void
     {
-        Rola::factory()
-            ->count(5)
-            ->create();
+        DB::table('rola')->insertOrIgnore([
+            ['id' => 1, 'naziv' => 'admin'],
+            ['id' => 2, 'naziv' => 'user'],
+        ]);
     }
 }
+
